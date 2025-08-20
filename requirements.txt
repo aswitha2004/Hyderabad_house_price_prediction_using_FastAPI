@@ -1,7 +1,5 @@
-matplotlib
+fastapi
+uvicorn
+scikit-learn
 numpy
 pandas
-# pickle5
-scikit-learn
-streamlit
-streamlit-option-menu
